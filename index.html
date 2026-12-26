@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paper Title and Video Demo</title>
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <title>CPIG: Controlling the Portrait Image Generation by Distilling 3D GAN’s Latent Directions</title>
+    <link rel="canonical" href="https://cpig-project.github.io/">
     <script id="MathJax-script" async
         src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <style>
@@ -98,7 +98,7 @@
     <!-- Pipeline Section with Image -->
     <div class="pipeline-section">
         <h2>Pipeline</h2>
-        <img class="pipeline-img" src="/CPIG/pipeline.png">
+        <img class="pipeline-img" src="./pipeline.png" alt="Overview of the CPIG portrait generation pipeline">
         <div class="pipeline-description">
             The overview of our method. Given an input image \(I\), CPIG first employs an encoder \(E\) to project the input image to the latent vector \(w_i\), which could be reconstructed by the EG3D. \(\alpha/\beta\) represents the randomly initialized geometry weight or appearance weight. Based on the learnable latent bases \(B_{geo}\)/\(B_{app}\), the geometry/appearance direction module formulates a geometry/appearance semantic direction \(w_g/w_a\) using a linear composition strategy. Note that \(w_g\) or \(w_a\) can be added to \(w_i\) together to ensure the generated images possess the desired attributes expected in \(w_g\) and \(w_a\).
         </div>
@@ -110,13 +110,13 @@
 
         <h2>Multi-view Results</h2>
         <video controls>
-            <source src="/CPIG/video_v61_2.mp4">
+            <source src="./video_v61_2.mp4">
             Your browser does not support the video tag.
         </video>
 
         <h2>Attribute Interpolation Results</h2>
         <video controls>
-            <source src="/CPIG/video_v62_2.mp4">
+            <source src="./video_v62_2.mp4">
             Your browser does not support the video tag.
         </video>
     </div>
